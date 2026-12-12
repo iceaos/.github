@@ -8,4 +8,4 @@ ICEAOS iki taraflı bir çatı marka.
 
 **[chaos](https://iceaos.com/chaos/)**: kod, oyun, beat ve gece muhabbeti için Discord topluluğu. Her cumartesi 21:00'de After Hours.
 
-[Kulis](https://iceaos.com/kulis/) · [Terimler](https://iceaos.com/sozluk/) · [Blog](https://iceaos.com/blog/) · [Instagram](https://www.instagram.com/iceaos/) · [YouTube](https://www.youtube.com/@iceaostudio) · [Discord](https://discord.gg/t2Q6eHC4F7)
+[Kulis](https://iceaos.com/kulis/) · [Terimler](https://iceaos.com/sozluk/) · [Blog](https://iceaos.com/blog/) · [Instagram](https://www.instagram.com/iceaos/) · [YouTube](https://www.youtube.com/@iceaos) · [Discord](https://discord.gg/t2Q6eHC4F7)
