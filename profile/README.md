@@ -2,7 +2,7 @@
 
 **built on ice & chaos** · [iceaos.com](https://iceaos.com)
 
-ICEAOS iki taraflı bir çatı marka.
+ICEAOS bir yapım evi: web siteleri, yazılım, otomasyon, tasarım ve video üretir.
 
 **[Studio](https://iceaos.com/studio/)**: markalar için web sitesi, online randevu sistemi, marka kimliği, Instagram içerik ve tanıtım videosu.
 
