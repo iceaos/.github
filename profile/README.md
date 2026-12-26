@@ -1,6 +1,6 @@
 # ICEAOS
 
-**built on ice & chaos** · [iceaos.com](https://iceaos.com)
+**built on ice & chaos** · [iceaos.com](https://iceaos.com/chaos)
 
 ICEAOS bir yapım evi: web siteleri, yazılım, otomasyon, tasarım ve video üretir.
 
